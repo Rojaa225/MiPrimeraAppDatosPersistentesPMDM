@@ -1,5 +1,5 @@
 package com.example.miprimeraappdatospersistentes_animedex
-
+//imports
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
